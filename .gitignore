@@ -32,3 +32,14 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+#--- DMA arbiter delivery: generated simulation/synthesis artifacts ----------
+sim/*.vvp
+sim/*.vcd
+sim/*.fst
+sim/*.wlf
+build/*.v
+build/*.vvp
+build/*.txt
+# *.log already ignored above (sim_run.log / tb_q2.log / policy_model.log)
+
